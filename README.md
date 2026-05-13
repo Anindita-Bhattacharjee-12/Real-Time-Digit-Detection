@@ -1,1 +1,1 @@
-This project used MNIST dataset for CNN model train. And then used openCV for real time digit detection
+This project utilized the MNIST dataset to train a Convolutional Neural Network (CNN) model for handwritten digit recognition. Subsequently, OpenCV was integrated to implement a real-time digit detection and prediction system using live camera input.
